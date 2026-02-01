@@ -1,0 +1,19 @@
+{
+  "name": "revel-bdd-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx bddge && npx playwright test",
+    "report": "npx http-server ./cucumber-report -c-1 -a localhost -o index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.2.0",
+    "playwright-bdd": "^8.4.2"
+  }
+}

@@ -1,0 +1,24 @@
+# npm
+node_modules
+npm-debug.log
+
+
+# tests
+test-output
+test-results
+playwright-report
+cucumber-report
+**/.features-gen/**/*.spec.ts
+**/.features-gen/**/*.spec.js
+build-archive.log
+temp_messages/
+
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+screenshots/
