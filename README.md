@@ -168,3 +168,19 @@ El workflow de GitHub Actions (.github/workflows/playwright-otp-example.yml) inc
 - Acceso seguro a Twilio para obtener el OTP dinámico.
 
 Esto permite que los tests se ejecuten automáticamente sin intervención manual, obteniendo el OTP real de manera confiable.
+
+# Pruebas a automatizar en Login y Filtros:
+
+Para el Login:
+- OTP incorrecto
+- Teléfono incompleto (2 digitos por ejemplo)
+- Email con formato erróneo
+- Distintos prefijos (Quizás paises con mas importancia o donde mas se usa revel)
+
+Para el filtro:
+- Filtro aplicado desde la opción "Filtros"
+- Filtros aplicados desde los filtros rapidos.
+- Filtro por cuota mensual
+
+Nota: Por el tema del captcha y aceptar las cookies lo que se puede hacer ya mas avanzado es guardar en un json un archivo
+de tipo json con un storage state como un setup, asi no se tiene que aceptar en cada test.

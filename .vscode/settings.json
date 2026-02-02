@@ -1,5 +1,8 @@
 {
     "cucumberautocomplete.steps": [
         "tests/steps/**.steps.ts"
-    ]
+    ],
+    "cucumberautocomplete.strictGherkinCompletion": false,
+    "cucumberautocomplete.smartSnippets": true,
+    "cucumberautocomplete.syncfeatures": true
 }
